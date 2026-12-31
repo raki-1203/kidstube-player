@@ -89,7 +89,7 @@
         window.onYouTubeIframeAPIReady = function () {
           player = new YT.Player("player", {
             videoId: videoId,
-            playerVars: { playsinline: 1, rel: 0, modestbranding: 1, start: start, origin: location.origin },
+            playerVars: { playsinline: 1, rel: 0, modestbranding: 1, fs: 0, start: start, origin: location.origin },
             events: {
               onReady: function () { ready = true; post({ type: "ready" }); apply(); },
               onStateChange: function (ev) {
